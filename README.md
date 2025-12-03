@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Rama Subbarao Annam  
 
-<!--
-**rama-subbarao/rama-subbarao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Engineer with 2+ years of experience building scalable applications using  
+**Java | Spring Boot | React.js | Microservices | AWS | Docker | CI/CD**
 
-Here are some ideas to get you started:
+💼 Interested in Software Developer roles in **Europe** (Germany, Netherlands, Ireland, Poland).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technologies & Tools
+- Java, Spring Boot, Spring MVC  
+- React.js, Redux  
+- REST APIs, Microservices  
+- SQL, PostgreSQL, MongoDB, Redis  
+- AWS (EC2, S3, Lambda, RDS)  
+- Docker, Jenkins, Git  
+- CI/CD, Linux, CloudWatch
+
+## 🌟 Highlight Projects
+✔ Multi-Tenant SaaS Platform (Java + Spring Boot + Redis + AWS)  
+✔ E-Commerce Microservices Backend (Spring Boot + Kafka)  
+✔ Full-Stack Job Portal (React + Spring Boot)  
+
+## 📫 Connect with Me
+- LinkedIn: www.linkedin.com/in/rama-subbarao  
+- Email: ramasubbaraoannam@gmail.com
